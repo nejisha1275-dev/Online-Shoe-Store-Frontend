@@ -1,0 +1,91 @@
+.body{
+    background: linear-gradient(to top left, #3333cc 34%, #ff6699 69%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.form{
+    background: white;
+    padding: 25px;
+    width: 300px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.btn1:hover{
+    background: #84b3e6;
+
+}
+.btn1{
+    background: linear-gradient(to left, #3399ff 0%, #ff99cc 60%);
+    border: none;
+    color: white;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 100px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.fa-facebook{
+    padding-left: 100px;
+    padding-bottom: 1px;
+    border: none;
+    color: rgb(9, 65, 247);
+}
+
+.fa-twitter{
+    padding-left: 10px;
+    padding-bottom: 1px;
+    border: none;
+    color: rgb(95, 201, 228);
+}
+
+.fa-google{
+    margin-top: 15px;
+    padding-left: 10px;
+    padding-bottom: 1px;
+    border: none;
+    color: rgb(236, 10, 10);
+}
+
+.forget{
+   text-align: center;
+   padding-left: 170px;
+}
+
+.signup{
+    text-align: center;
+    padding: center;
+}
+
+.inform{
+    text-align: center;
+    padding: center;
+}
+   
+.input-box {
+  position: relative;
+  width: 250px;
+  margin-bottom: 15px;
+}
+
+.input-box i {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+  color: #777;
+}
+
+.input-box input {
+    background: white;
+    padding: 10px 10px 10px 35px; /* space for icon */
+    width: 300px;
+    border: none;
+    border-radius: 0px;
+    box-shadow: 0 0 10px rgba(201, 196, 196, 0.692);
+    border-style: outset;  
+}

@@ -1,0 +1,135 @@
+.facebook{
+
+}
+
+.insta{
+    margin-left: 10px;
+}
+
+.youtube{
+    margin-left: 10px;
+}
+
+.pinterest{
+    margin-left: 10px;
+}
+
+.offer{
+    margin-left: 260px;
+}
+
+.contact{
+    margin-left: 260px;
+}
+
+.cart{
+    margin-left: 14px;
+}
+
+.login{
+    margin-left: 14px;
+}
+
+
+.user{
+    margin-left: 10px;
+}
+
+.shopping{
+    margin-left: 10px;
+}
+
+.glass{
+    margin-left: 10px;
+}
+
+#home1{
+    margin-left: 500px;
+}
+/* Blue dot indicators */
+.carousel-indicators button {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: #0d6efd; /* Bootstrap primary blue */
+  opacity: 0.4;
+  margin: 0 6px;
+}
+
+.carousel-indicators .active {
+  opacity: 1;
+  background-color: #0d6efd;
+}
+
+
+.btn1:hover{
+    background-color: rgb(22, 107, 22);
+
+}
+.btn1{
+    position: relative;
+    left:850px;
+    bottom:90px;
+    background-color: crimson;
+    color: aliceblue;
+    border:none;
+    padding-left: 45px;
+    padding-right: 45px;
+    padding-bottom: 13px;
+    padding-top: 13px;
+}
+
+.fa-bag-shopping,
+.fa-magnifying-glass-plus{
+    display: none !important;     /* force hidden */
+    position: relative;
+    left:100px;
+    bottom:100px;
+    border-radius: 100%;
+ 
+   
+}
+.col-sm-3:hover .fa-bag-shopping,
+.col-sm-3:hover .fa-magnifying-glass-plus{
+    display: inline-block !important;
+    font-size: 40px;
+    color: rgba(39, 2, 143, 0.76);
+
+}
+
+.copy{
+    padding-top: 80px;
+}
+
+.by{
+    padding-left: 1000px;
+    padding-bottom: 100px;
+}
+
+.btn2:hover{
+    background-color: rgba(10, 119, 119, 0.918);
+}
+
+.btn2{
+    position: relative;
+    left:1150px;
+    bottom:30px;
+    background-color: rgb(55, 22, 145);
+    color: aliceblue;
+    border:none;
+}
+
+.loginform:hover{
+    color: rgba(240, 18, 48, 0.918);
+}
+
+.loginform{
+    color: black;
+    text-decoration-line: none;
+}
+#bt8{
+    background-color: rgb(6, 116, 21);
+    padding-left: 60px;
+    padding-right: 60px;
+    color: aliceblue;
+}
