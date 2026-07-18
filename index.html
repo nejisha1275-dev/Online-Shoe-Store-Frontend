@@ -5,381 +5,316 @@
   <title>Bootstrap Example</title>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link href="css/bootstrap.min.css" rel="stylesheet">
-<script src="js/bootstrap.bundle.min.js"></script>
-<script src="js/popper.min.js"></script>
-<script src="js/bootstrap.min.js"></script>
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <!-- Fixed Font Awesome CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <!-- Only ONE Bootstrap JS bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
 </head>
 <body>
 
     <div class="container-fluid">
-        <p>
-            <span class="facebook"><i class="fa-brands fa-facebook"></i></span>
-            <span class="insta"><i class="fa-brands fa-instagram"></i></span>
-            <span class="youtube"><i class="fa-brands fa-youtube"></i></span>
-            <span class="pinterest"><i class="fa-brands fa-pinterest"></i></span>
-            <span class="offer"><b>Special Offer:</b> Free Shipping on all the orders above $100</span>
-            <span class="contact"><b>Contact</b></span>
-            <span class="cart"><b>Cart</b></span>
-          <a href="NejionlineStoreLoginForm.html" class="loginform"><span class="login"><b>Login</b></span></a>
-        </p>
+        <div class="row">
+            <div class="col-12 text-center text-md-start">
+                <span class="facebook"><i class="fa-brands fa-facebook"></i></span>
+                <span class="insta"><i class="fa-brands fa-instagram"></i></span>
+                <span class="youtube"><i class="fa-brands fa-youtube"></i></span>
+                <span class="pinterest"><i class="fa-brands fa-pinterest"></i></span>
+                <span class="offer d-block d-md-inline"><b>Special Offer:</b> Free Shipping on all the orders above $100</span>
+                <span class="contact"><b>Contact</b></span>
+                <span class="cart"><b>Cart</b></span>
+                <a href="NejionlineStoreLoginForm.html" class="loginform"><span class="login"><b>Login</b></span></a>
+            </div>
+        </div>
     </div>
 
    <section>
     <nav class="navbar navbar-expand-lg navbar-light bg-light">
-  <div class="container-fluid">
-    <a class="navbar-brand" href="#"> <h2 style="font-family: snap itc">Neji</h2><h6 style="margin-top: -11px;">Online Store</h6></a>
-    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-        <li class="nav-item dropdown" id="home1">
-          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            Home
-          </a>
-          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-            <li><a class="dropdown-item" href="#">Home V1</a></li>
-            <li><a class="dropdown-item" href="#">Home V2</a></li>
-            </ul>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">Men</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">Women</a>
-        </li>
-        <li class="nav-item dropdown">
-          <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-            Page
-          </a>
-          <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-            <li><a class="dropdown-item" href="#">About Us</a></li>
-            <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item" href="#">Shop</a></li>
-            <li><a class="dropdown-item" href="#">Blog</a></li>
-            <li><a class="dropdown-item" href="#">Single Product</a></li>
-            <li><a class="dropdown-item" href="#">Single Post</a></li>
-            <li><a class="dropdown-item" href="#">Style</a></li>
-            <li><a class="dropdown-item" href="#">Cart</a></li>
-            <li><a class="dropdown-item" href="#">Login</a></li>
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#"> 
+          <h2 style="font-family: snap itc">Neji</h2>
+          <h6 style="margin-top: -11px;">Online Store</h6>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Home
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                <li><a class="dropdown-item" href="#">Home V1</a></li>
+                <li><a class="dropdown-item" href="#">Home V2</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#">Men</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Women</a></li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown2" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Page
+              </a>
+              <ul class="dropdown-menu" aria-labelledby="navbarDropdown2">
+                <li><a class="dropdown-item" href="#">About Us</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="#">Shop</a></li>
+                <li><a class="dropdown-item" href="#">Blog</a></li>
+                <li><a class="dropdown-item" href="#">Single Product</a></li>
+                <li><a class="dropdown-item" href="#">Single Post</a></li>
+                <li><a class="dropdown-item" href="#">Style</a></li>
+                <li><a class="dropdown-item" href="#">Cart</a></li>
+                <li><a class="dropdown-item" href="#">Login</a></li>
+              </ul>
+            </li>
+            <li class="nav-item"><a class="nav-link" href="#">Sale</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Shop</a></li>
           </ul>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">Sale</a>
-        </li>
-        <li class="nav-item">
-          <a class="nav-link" href="#">Shop</a>
-        </li>
-      </ul>
-      <ul>
-        <span class="user"><i class="fa-regular fa-user"></i></span>
-        <span class="shopping"><i class="fa-solid fa-cart-shopping"></i></span>
-        <span class="glass"><i class="fa-solid fa-magnifying-glass"></i></span>
-      </ul>
-    </div>
-  </div>
-</nav>
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><span class="user"><i class="fa-regular fa-user"></i></span></li>
+            <li class="nav-item"><span class="shopping"><i class="fa-solid fa-cart-shopping"></i></span></li>
+            <li class="nav-item"><span class="glass"><i class="fa-solid fa-magnifying-glass"></i></span></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
    </section>
    
    <section>
-  <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
-
-    <!-- Indicators -->
-    <div class="carousel-indicators">
-      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"></button>
-      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"></button>
-      <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"></button>
-    </div>
-
-    <!-- Slides -->
-    <div class="carousel-inner">
-      <div class="carousel-item active">
-        <img src="shoe1.jpg" class="d-block w-100" alt="Slide 1" style="height: 800px;">
-      </div>
-      <div class="carousel-item">
-        <img src="shoe3.jpg" class="d-block w-100" alt="Slide 2"style="height: 800px;">
-      </div>
-      <div class="carousel-item">
-        <img src="shoe5.jpg" class="d-block w-100" alt="Slide 3" style="height: 800px;">
-      </div>
-    </div>
-
-    <!-- Controls -->
-    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
-      <span class="carousel-control-prev-icon"></span>
-    </button>
-
-    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
-      <span class="carousel-control-next-icon"></span>
-    </button>
-
-  </div>
-</section>
+     <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+       <div class="carousel-indicators">
+         <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"></button>
+         <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"></button>
+         <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"></button>
+       </div>
+       <div class="carousel-inner">
+         <div class="carousel-item active">
+           <img src="shoe1.jpg" class="d-block w-100" alt="Slide 1" style="height: 400px; object-fit: cover;">
+         </div>
+         <div class="carousel-item">
+           <img src="shoe3.jpg" class="d-block w-100" alt="Slide 2" style="height: 400px; object-fit: cover;">
+         </div>
+         <div class="carousel-item">
+           <img src="shoe5.jpg" class="d-block w-100" alt="Slide 3" style="height: 400px; object-fit: cover;">
+         </div>
+       </div>
+       <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+         <span class="carousel-control-prev-icon"></span>
+       </button>
+       <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+         <span class="carousel-control-next-icon"></span>
+       </button>
+     </div>
+   </section>
 <br><br><br>
-<section>
-
-  <div class="container" style="background-color: rgb(226, 245, 245);"><br><br>
-    <h1 style="font-family: Algerian;  padding-left: 70px;">10% OFF Discount<br>Coupons</h1>
-    <br>
-    <p style="margin-top: -30px; padding-left: 70px;">Subscribe us to get 10% OFF on all the purchases</p>
-    <button class="btn1">EMAIL ME</button>
-  </div>
-</section>
+   <section>
+     <div class="container" style="background-color: rgb(226, 245, 245);"><br><br>
+       <h1 style="font-family: Algerian; padding-left: 20px;">10% OFF Discount<br>Coupons</h1>
+       <br>
+       <p style="margin-top: -30px; padding-left: 20px;">Subscribe us to get 10% OFF on all the purchases</p>
+       <button class="btn1 btn btn-primary">EMAIL ME</button>
+     </div>
+   </section>
 <br><br>
-<section>
-
-  <div class="container-fluid">
-    <h4>FEATURED PRODUCTS</h4>
-    <button class="btn2">View All</button><br>
-    <div class="row">
-      <div class="col-sm-3" ><img src="shoe3.jpg" width="300px" height="200px"><i class="fa-solid fa-bag-shopping"></i><i class="fa-solid fa-magnifying-glass-plus"></i></div>
-      <div class="col-sm-3"><img src="shoe5.jpg" width="300px" height="200px"><i class="fa-solid fa-bag-shopping"></i><i class="fa-solid fa-magnifying-glass-plus"></i></div>
-      <div class="col-sm-3"><img src="shoe6.jpg" width="300px" height="200px"><i class="fa-solid fa-bag-shopping"></i><i class="fa-solid fa-magnifying-glass-plus"></i></div>
-      <div class="col-sm-3"><img src="shoe7.jpg" width="300px" height="200px"><i class="fa-solid fa-bag-shopping"></i><i class="fa-solid fa-magnifying-glass-plus"></i></div>
-    </div>
-    <br>
-    <div class="row">
-      <div class="col-sm-3"><h3 style="font-family: gabriola;font-size: x-large;">Running Shoes<b style="margin-left: 130px;">Rs 99</b></h3></div>
-      <div class="col-sm-3"><h3 style="font-family: gabriola;font-size: x-large;">Running Shoes<b style="margin-left: 130px;">Rs 99</b></h3></div>
-      <div class="col-sm-3"><h3 style="font-family: gabriola;font-size: x-large;">Shoes for women<b style="margin-left: 120px;">Rs 99</b></h3></div>
-      <div class="col-sm-3"><h3 style="font-family: gabriola;font-size: x-large;">Shoes for women<b style="margin-left: 120px;">Rs 99</b></h3></div>
-    </div>
-  </div>
-</section>
+   <section>
+     <div class="container-fluid">
+       <div class="d-flex justify-content-between align-items-center">
+         <h4>FEATURED PRODUCTS</h4>
+         <button class="btn2 btn btn-outline-primary">View All</button>
+       </div>
+       <br>
+       <div class="row">
+         <div class="col-6 col-md-3 mb-3">
+           <img src="shoe3.jpg" class="img-fluid" alt="Product">
+           <i class="fa-solid fa-bag-shopping"></i>
+           <i class="fa-solid fa-magnifying-glass-plus"></i>
+           <h5 style="font-family: gabriola; font-size: large;">Running Shoes <b class="float-end">Rs 99</b></h5>
+         </div>
+         <div class="col-6 col-md-3 mb-3">
+           <img src="shoe5.jpg" class="img-fluid" alt="Product">
+           <i class="fa-solid fa-bag-shopping"></i>
+           <i class="fa-solid fa-magnifying-glass-plus"></i>
+           <h5 style="font-family: gabriola; font-size: large;">Running Shoes <b class="float-end">Rs 99</b></h5>
+         </div>
+         <div class="col-6 col-md-3 mb-3">
+           <img src="shoe6.jpg" class="img-fluid" alt="Product">
+           <i class="fa-solid fa-bag-shopping"></i>
+           <i class="fa-solid fa-magnifying-glass-plus"></i>
+           <h5 style="font-family: gabriola; font-size: large;">Shoes for women <b class="float-end">Rs 99</b></h5>
+         </div>
+         <div class="col-6 col-md-3 mb-3">
+           <img src="shoe7.jpg" class="img-fluid" alt="Product">
+           <i class="fa-solid fa-bag-shopping"></i>
+           <i class="fa-solid fa-magnifying-glass-plus"></i>
+           <h5 style="font-family: gabriola; font-size: large;">Shoes for women <b class="float-end">Rs 99</b></h5>
+         </div>
+       </div>
+     </div>
+   </section>
 <br><br><br><br><br><br>
-<section>
-
-  <div class="container-fluid">
-    <div class="row">
-      <div class="col-sm-6"><img src="shoe7.jpg" width="600px" height="400px" style="border-radius: 20px";> </div>
-      <div class="col-sm-6"><img src="shoe6.jpg" width="600px" height="400px" style="border-radius: 20px";></div>
-    </div>
-  </div>
-</section>
+   <section>
+     <div class="container-fluid">
+       <div class="row">
+         <div class="col-12 col-md-6 mb-3">
+           <img src="shoe7.jpg" class="img-fluid rounded-3" alt="Banner">
+         </div>
+         <div class="col-12 col-md-6 mb-3">
+           <img src="shoe6.jpg" class="img-fluid rounded-3" alt="Banner">
+         </div>
+       </div>
+     </div>
+   </section>
 <br><br>
-<section>
-  <div class="container-fluid">
-    <h4>LATEST PRODUCTS</h4>
-    <button class="btn2">View All</button><br>
-    <div class="row">
-      <div class="col-sm-3"><img src="shoe1.jpg" width="300px" height="200px"><i class="fa-solid fa-bag-shopping"></i><i class="fa-solid fa-magnifying-glass-plus"></i></div>
-      <div class="col-sm-3"><img src="shoe7.jpg" width="300px" height="200px"><i class="fa-solid fa-bag-shopping"></i><i class="fa-solid fa-magnifying-glass-plus"></i></div>
-      <div class="col-sm-3"><img src="shoe4.jpg" width="300px" height="200px"><i class="fa-solid fa-bag-shopping"></i><i class="fa-solid fa-magnifying-glass-plus"></i></div>
-      <div class="col-sm-3"><img src="shoe3.jpg" width="300px" height="200px"><i class="fa-solid fa-bag-shopping"></i><i class="fa-solid fa-magnifying-glass-plus"></i></div>
-    </div>
-    <br>
-    <div class="row">
-      <div class="col-sm-3"><h3 style="font-family: gabriola;font-size: x-large;">Running Shoes<b style="margin-left: 130px;">Rs 99</b></h3></div>
-      <div class="col-sm-3"><h3 style="font-family: gabriola;font-size: x-large;">Shoes for women<b style="margin-left: 120px;">Rs 99</b></h3></div>
-      <div class="col-sm-3"><h3 style="font-family: gabriola;font-size: x-large;">Shoes for women<b style="margin-left: 120px;">Rs 99</b></h3></div>
-      <div class="col-sm-3"><h3 style="font-family: gabriola;font-size: x-large;">Running Shoes<b style="margin-left: 130px;">Rs 99</b></h3></div>
-    </div>
-  </div>
-</section>
+   <section>
+     <div class="container-fluid">
+       <div class="d-flex justify-content-between align-items-center">
+         <h4>LATEST PRODUCTS</h4>
+         <button class="btn2 btn btn-outline-primary">View All</button>
+       </div>
+       <br>
+       <div class="row">
+         <div class="col-6 col-md-3 mb-3">
+           <img src="shoe1.jpg" class="img-fluid" alt="Product">
+           <i class="fa-solid fa-bag-shopping"></i>
+           <i class="fa-solid fa-magnifying-glass-plus"></i>
+           <h5 style="font-family: gabriola; font-size: large;">Running Shoes <b class="float-end">Rs 99</b></h5>
+         </div>
+         <div class="col-6 col-md-3 mb-3">
+           <img src="shoe7.jpg" class="img-fluid" alt="Product">
+           <i class="fa-solid fa-bag-shopping"></i>
+           <i class="fa-solid fa-magnifying-glass-plus"></i>
+           <h5 style="font-family: gabriola; font-size: large;">Shoes for women <b class="float-end">Rs 99</b></h5>
+         </div>
+         <div class="col-6 col-md-3 mb-3">
+           <img src="shoe4.jpg" class="img-fluid" alt="Product">
+           <i class="fa-solid fa-bag-shopping"></i>
+           <i class="fa-solid fa-magnifying-glass-plus"></i>
+           <h5 style="font-family: gabriola; font-size: large;">Shoes for women <b class="float-end">Rs 99</b></h5>
+         </div>
+         <div class="col-6 col-md-3 mb-3">
+           <img src="shoe3.jpg" class="img-fluid" alt="Product">
+           <i class="fa-solid fa-bag-shopping"></i>
+           <i class="fa-solid fa-magnifying-glass-plus"></i>
+           <h5 style="font-family: gabriola; font-size: large;">Running Shoes <b class="float-end">Rs 99</b></h5>
+         </div>
+       </div>
+     </div>
+   </section>
 <br><br>
- <section class="text-center">
-<div class="container">
-
-  <h3 class="mb-5">Contact us</h3>
-
-  <div class="row">
-    <div class="col-lg-5">
-      <iframe
-       src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13187.670854230952!2d77.53845066142165!3d8.08830637972642!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b04ed3d2a087861%3A0x1e790e896aeffaa0!2sKanniyakumari%2C%20Tamil%20Nadu!5e1!3m2!1sen!2sin!4v1768371754483!5m2!1sen!2sin"
-       width="450" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-    </div>
-
-    <div class="col-lg-7">
-      <form>
-        <div class="row">
-          <div class="col-md-7">
-            <div class="row mb-7">
-              <div class="col-md-12 mb-4 mb-md-0">
-                <div data-mdb-input-init class="form-outline">
-                  <label class="form-label" for="form3Example1">First name</label>
-                  <input type="text" id="form3Example1" class="form-control" />
-                </div>
-              </div>
-              <div class="col-md-12">
-                <div data-mdb-input-init class="form-outline">
-                  <label class="form-label" for="form3Example2">Email Address</label>
-                  <input type="email" id="form3Example2" class="form-control" />
-                </div>
-              </div>
-            </div>
-            <div data-mdb-input-init class="form-outline mb-3">
-              <label class="form-label" for="form3Example3">Contact No</label>
-              <input type="text" id="form3Example3" class="form-control" />
-            </div>
-            <div data-mdb-input-init class="form-outline mb-4">
-              <label class="form-label" for="form3Example3">Massage</label>
-              <textarea class="form-control" id="form4Example3" rows="4"></textarea>
-            </div>
-            <div class="text-center text-md-start">
-              <button type="submit" data-mdb-button-init data-mdb-ripple-init class="btn" id="bt8">
-                Send
-              </button>
-            </div>
-          </div>
-          <div class="col-md-4">
-            <ul class="list-unstyled">
-              <li>
-                <i class="fas fa-map-marker-alt fa-1x text-primary"></i>
-                <p><small>Neji Online Store 123 Main Street,KanniyaKumari - India.</small></p>
-              </li>
-              <li>
-                <i class="fas fa-phone fa-1x text-primary"></i>
-                <p><small>+91 012 345 6789</small></p>
-              </li>
-              <li>
-                <i class="fas fa-envelope fa-1x text-primary"></i>
-                <p><small>Neji@website.com</small></p>
-              </li>
-            </ul>
-          </div>
-        </div>
-      </form>
-
-    </div>
-  </div>
-  </div>
-
-
-</section>
+   <section class="text-center">
+     <div class="container">
+       <h3 class="mb-5">Contact us</h3>
+       <div class="row">
+         <div class="col-lg-5 mb-4">
+           <iframe
+             src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13187.670854230952!2d77.53845066142165!3d8.08830637972642!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b04ed3d2a087861%3A0x1e790e896aeffaa0!2sKanniyakumari%2C%20Tamil%20Nadu!5e1!3m2!1sen!2sin!4v1768371754483!5m2!1sen!2sin"
+             class="w-100" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+           </iframe>
+         </div>
+         <div class="col-lg-7">
+           <form>
+             <div class="row">
+               <div class="col-md-7">
+                 <div class="row mb-3">
+                   <div class="col-12">
+                     <div class="form-outline">
+                       <label class="form-label" for="form3Example1">First name</label>
+                       <input type="text" id="form3Example1" class="form-control" />
+                     </div>
+                   </div>
+                   <div class="col-12 mt-3">
+                     <div class="form-outline">
+                       <label class="form-label" for="form3Example2">Email Address</label>
+                       <input type="email" id="form3Example2" class="form-control" />
+                     </div>
+                   </div>
+                 </div>
+                 <div class="form-outline mb-3">
+                   <label class="form-label" for="form3Example3">Contact No</label>
+                   <input type="text" id="form3Example3" class="form-control" />
+                 </div>
+                 <div class="form-outline mb-4">
+                   <label class="form-label" for="form4Example3">Message</label>
+                   <textarea class="form-control" id="form4Example3" rows="4"></textarea>
+                 </div>
+                 <div class="text-center text-md-start">
+                   <button type="submit" class="btn btn-primary">Send</button>
+                 </div>
+               </div>
+               <div class="col-md-5 mt-4 mt-md-0">
+                 <ul class="list-unstyled">
+                   <li><i class="fas fa-map-marker-alt text-primary"></i> Neji Online Store 123 Main Street, KanniyaKumari - India.</li>
+                   <li class="mt-3"><i class="fas fa-phone text-primary"></i> +91 012 345 6789</li>
+                   <li class="mt-3"><i class="fas fa-envelope text-primary"></i> Neji@website.com</li>
+                 </ul>
+               </div>
+             </div>
+           </form>
+         </div>
+       </div>
+     </div>
+   </section>
 <br>
-    <section class="">
-    <div class="container text-center text-md-start mt-5" style="background-color: rgba(210, 240, 240, 0.822);"><br>
-      <div class="row mt-3">
-      <div class="col-md-7 col-lg-2 col-xl-2 mx-auto mb-md-0 mb-7">
-        <h6 class="text-uppercase fw-bold mb-4">
-          <i class="fas fa-gem me-3"></i>Info</h6>
-          <p>
-            <h6 class="text-reset">Track Your Order</h6>
-          </p>
-          <p>
-            <h6 class="text-reset">Our Blog</h6>
-          </p>
-          <p>
-            <h6 class="text-reset">Privacy policy</h6>
-          </p>
-          <p>
-            <h6 class="text-reset">Shipping</h6>
-          </p>
-          <p>
-            <h6 class="text-reset">Contact Us</h6>
-          </p>
-          <p>
-            <h6 class="text-reset">Help</h6>
-          </p>
-          <p>
-            <h6 class="text-reset">Community</h6>
-          </p>
-        </div>
+   <footer>
+     <div class="container text-center text-md-start mt-5" style="background-color: rgba(210, 240, 240, 0.822);"><br>
+       <div class="row mt-3">
+         <div class="col-6 col-md-2 mb-4">
+           <h6 class="text-uppercase fw-bold">Info</h6>
+           <p><a href="#" class="text-reset text-decoration-none">Track Your Order</a></p>
+           <p><a href="#" class="text-reset text-decoration-none">Our Blog</a></p>
+           <p><a href="#" class="text-reset text-decoration-none">Privacy policy</a></p>
+           <p><a href="#" class="text-reset text-decoration-none">Shipping</a></p>
+           <p><a href="#" class="text-reset text-decoration-none">Contact Us</a></p>
+           <p><a href="#" class="text-reset text-decoration-none">Help</a></p>
+           <p><a href="#" class="text-reset text-decoration-none">Community</a></p>
+         </div>
+         <div class="col-6 col-md-2 mb-4">
+           <h6 class="text-uppercase fw-bold">About</h6>
+           <p><a href="#" class="text-reset text-decoration-none">History</a></p>
+           <p><a href="#" class="text-reset text-decoration-none">Our Team</a></p>
+           <p><a href="#" class="text-reset text-decoration-none">Services</a></p>
+           <p><a href="#" class="text-reset text-decoration-none">Company</a></p>
+           <p><a href="#" class="text-reset text-decoration-none">Manufacture</a></p>
+           <p><a href="#" class="text-reset text-decoration-none">Wholesale</a></p>
+           <p><a href="#" class="text-reset text-decoration-none">Retail</a></p>
+         </div>
+         <div class="col-6 col-md-2 mb-4">
+           <h6 class="text-uppercase fw-bold">Women Shoes</h6>
+           <p><a href="#" class="text-reset text-decoration-none">Track Your Order</a></p>
+           <p><a href="#" class="text-reset text-decoration-none">Our Blog</a></p>
+           <p><a href="#" class="text-reset text-decoration-none">Privacy policy</a></p>
+           <p><a href="#" class="text-reset text-decoration-none">Shipping</a></p>
+           <p><a href="#" class="text-reset text-decoration-none">Contact Us</a></p>
+           <p><a href="#" class="text-reset text-decoration-none">Help</a></p>
+           <p><a href="#" class="text-reset text-decoration-none">Community</a></p>
+         </div>
+         <div class="col-6 col-md-2 mb-4">
+           <h6 class="text-uppercase fw-bold">Popular</h6>
+           <p><a href="#" class="text-reset text-decoration-none">Prices Drop</a></p>
+           <p><a href="#" class="text-reset text-decoration-none">New Products</a></p>
+           <p><a href="#" class="text-reset text-decoration-none">Best Sales</a></p>
+           <p><a href="#" class="text-reset text-decoration-none">Stores</a></p>
+           <p><a href="#" class="text-reset text-decoration-none">Login</a></p>
+           <p><a href="#" class="text-reset text-decoration-none">Cart</a></p>
+         </div>
+         <div class="col-md-3 mb-4">
+           <h6 class="text-uppercase fw-bold">Get In Touch</h6>
+           <p><i class="fas fa-home me-2"></i>Neji Online Store 123 Main Street, KanniyaKumari - India.</p>
+           <p><i class="fas fa-phone me-2"></i>Call us:+91 012 345 6789</p>
+           <p><i class="fas fa-envelope me-2"></i>Neji@website.com</p>
+         </div>
+       </div><br>
+     </div>
+   </footer>
 
-          <div class="col-md-7 col-lg-2 col-xl-2 mx-auto mb-md-0 mb-7">
-          <h6 class="text-uppercase fw-bold mb-4">
-            About
-          </h6>
-          <p>
-            <h6 class="text-reset">History</h6>
-          </p>
-          <p>
-            <h6 class="text-reset">Our Team</h6>
-          </p>
-          <p>
-            <h6 class="text-reset">Services</h6>
-          </p>
-          <p>
-            <h6 class="text-reset">Company</h6>
-          </p>
-          <p>
-            <h6 class="text-reset">Manufacture</h6>
-          </p>
-          <p>
-            <h6 class="text-reset">Wholesale</h6>
-          </p>
-          <p>
-            <h6 class="text-reset">Retail</h6>
-          </p>
-        </div>
+   <section class="text-center py-3">
+     <div class="container">
+       <p><b style="color: rgb(6, 20, 202);">©Copyright Stylish2026</b>, All right reserved.</p>
+       <p>Designed By <b style="color: rgb(6, 20, 202);">HTML Codez</b><br>
+       Distributed by <b style="color: rgb(6, 20, 202);">Nejisha</b></p>
+     </div>
+   </section>
 
-        <div class="col-md-7 col-lg-2 col-xl-2 mx-auto mb-md-0 mb-7">
-          <h6 class="text-uppercase fw-bold mb-4">
-            Women Shoes
-          </h6>
-          <p>
-            <h6 class="text-reset">Track Your Order</h6>
-          </p>
-          <p>
-            <h6 class="text-reset">Our Blog</h6>
-          </p>
-          <p>
-            <h6 class="text-reset">Privacy policy</h6>
-          </p>
-          <p>
-            <h6 class="text-reset">Shipping</h6>
-          </p>
-          <p>
-            <h6 class="text-reset">Contact Us</h6>
-          </p>
-          <p>
-            <h6 class="text-reset">Help</h6>
-          </p>
-          <p>
-            <h6 class="text-reset">Community</h6>
-          </p>
-        </div>
-
-        <div class="col-md-7 col-lg-2 col-xl-2 mx-auto mb-md-0 mb-7">
-          <h6 class="text-uppercase fw-bold mb-4">
-            Popular
-          </h6>
-          <p>
-            <h6 class="text-reset">Prices Drop</h6>
-          </p>
-          <p>
-            <h6 class="text-reset">New Products</h6>
-          </p>
-          <p>
-            <h6 class="text-reset">Best Sales</h6>
-          </p>
-          <p>
-            <h6 class="text-reset">Stores</h6>
-          </p>
-          <p>
-            <h6 class="text-reset">Login</h6>
-          </p>
-          <p>
-            <h6 class="text-reset">Cart</h6>
-          </p>
-          </div>
-
-
-        <div class="col-md-7 col-lg-3 col-xl-3 mx-auto mb-md-0 mb-9">
-          <h6 class="text-uppercase fw-bold mb-4">Get In Touch</h6>
-          <p class="fa-home"><i class="fas fa-home me-3"></i>Neji Online Store 123 Main Street,KanniyaKumari - India.</p>
-          <p class="fa-phone"><i class="fas fa-phone me-3"></i>Call us:+91 012 345 6789</p>
-          <p class="fa-envelope"><i class="fas fa-envelope me-3"></i>Neji@website.com</p>
-        </div>
-      </div><br>
-      </div>
-      </section>
-
-      <section>
-        <div class="copy">
-        <p><b style="color: rgb(6, 20, 202);">©Copyright Stylish2026</b>,All right reserved.</p>
-      </div>
-      <div class="by">
-      <a>Designed By <b style="color: rgb(6, 20, 202);">HTML Codez</b></a><br>
-      <a>Distributed by <b style="color: rgb(6, 20, 202);">Nejisha</b></a>
-      </div>
-      </section>
-
-    </footer>
-
-  </section>
 </body>
+</html>
